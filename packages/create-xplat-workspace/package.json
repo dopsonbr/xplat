@@ -27,8 +27,8 @@
   },
   "homepage": "https://nstudio.io/xplat",
   "dependencies": {
-    "tmp": "0.0.33",
-    "yargs-parser": "10.0.0",
+    "tmp": "0.2.4",
+    "yargs-parser": "13.1.2",
     "yargs": "^11.0.0"
   }
 }
